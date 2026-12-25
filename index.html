@@ -1,0 +1,541 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Magnate Enterprises - Premier laundromat and dry cleaning service. Quality fabric care for homes and businesses." />
+  <title>The Magnate Enterprises | Premier Laundry & Dry Cleaning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="The Magnate Enterprises home">
+        <img src="logo.jpg" alt="The Magnate Enterprises logo" class="brand-logo" />
+        <span class="brand-name">The Magnate <span class="brand-accent">Enterprises</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#why-us">Why Us</a>
+        <a class="nav-link" href="#business">For Business</a>
+        <a class="nav-link" href="#contact" class="nav-cta">Book a Pickup</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="bubble b1"></span>
+        <span class="bubble b2"></span>
+        <span class="bubble b3"></span>
+        <span class="bubble b4"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-animate">Premier Laundromat & Dry Cleaning</p>
+          <h1 class="hero-title hero-animate">
+            Fresh clothes.<br /><span class="text-teal">Zero hassle.</span>
+          </h1>
+          <p class="hero-lead hero-animate">
+            At <strong>The Magnate Enterprises</strong>, we understand the value of your time and the
+            importance of pristine clothing. Our state-of-the-art facility offers a comprehensive range
+            of laundry and dry cleaning services to meet all your fabric care needs.
+          </p>
+          <div class="hero-actions hero-animate">
+            <a class="btn btn-primary" href="#contact">Schedule a Pickup</a>
+            <a class="btn btn-ghost" href="#services">Explore Services</a>
+          </div>
+          <div class="hero-trust hero-animate">
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <span>Open daily: 5:00 AM - 9:00 PM</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5L2.6 9.8l6.5-.9L12 3z"/></svg>
+              </span>
+              <span>Premium fabric care</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual hero-animate">
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <p class="card-label">Your fabric, our care</p>
+              <div class="status-pill"><span class="dot"></span>Accepting orders</div>
+            </div>
+            <div class="hero-illustration" aria-hidden="true">
+              <svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" role="img">
+                <defs>
+                  <linearGradient id="washGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#d9f3f2;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#a9dbd8;stop-opacity:1" />
+                  </linearGradient>
+                  <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#7fd0cb;stop-opacity:0.9" />
+                    <stop offset="100%" style="stop-color:#2f8f8a;stop-opacity:0.9" />
+                  </linearGradient>
+                </defs>
+                <!-- machine body -->
+                <rect x="95" y="30" width="230" height="260" rx="28" fill="#ffffff" stroke="#d7e7ea" stroke-width="3"/>
+                <rect x="95" y="30" width="230" height="58" rx="28" fill="#f3f9fa"/>
+                <rect x="95" y="68" width="230" height="20" fill="#f3f9fa"/>
+                <line x1="95" y1="88" x2="325" y2="88" stroke="#d7e7ea" stroke-width="2"/>
+                <!-- controls -->
+                <circle cx="268" cy="59" r="8" fill="#2f8f8a"/>
+                <circle cx="292" cy="59" r="8" fill="#e8f2f3" stroke="#c9dadd" stroke-width="2"/>
+                <rect x="125" y="50" width="62" height="18" rx="9" fill="#eaf5f5"/>
+                <!-- door -->
+                <circle cx="210" cy="185" r="88" fill="#eef6f7" stroke="#d2e3e6" stroke-width="3"/>
+                <circle cx="210" cy="185" r="72" fill="url(#washGrad)" stroke="#c7dadd" stroke-width="2"/>
+                <!-- water / clothes -->
+                <path d="M145 200 Q170 182 195 198 T245 196 T275 205 L275 240 Q255 258 210 258 Q165 258 145 240 Z" fill="url(#waterGrad)" opacity="0.85"/>
+                <path d="M160 198 Q185 210 210 196 T260 202" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+                <circle cx="185" cy="225" r="7" fill="#ffffff" opacity="0.5"/>
+                <circle cx="235" cy="232" r="5" fill="#ffffff" opacity="0.45"/>
+                <!-- shine -->
+                <path d="M165 130 Q175 115 195 112" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+                <!-- sparkles -->
+                <g fill="#2f8f8a">
+                  <path d="M340 95 L345 105 L356 108 L346 114 L348 125 L340 118 L332 125 L334 114 L324 108 L335 105 Z" opacity="0.9"/>
+                  <path d="M70 210 L74 218 L83 220 L75 225 L77 234 L70 228 L63 234 L65 225 L57 220 L66 218 Z" opacity="0.7"/>
+                  <path d="M350 245 L353 251 L360 252 L354 257 L356 264 L350 259 L344 264 L346 257 L340 252 L347 251 Z" opacity="0.6"/>
+                </g>
+                <!-- base shadow -->
+                <ellipse cx="210" cy="302" rx="120" ry="10" fill="#c9dce0" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="hero-card-stats">
+              <div class="mini-stat">
+                <span class="mini-stat-num">24/7</span>
+                <span class="mini-stat-label">Self-service machines</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-num">100%</span>
+                <span class="mini-stat-label">Fabric-focused care</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#services" aria-label="Scroll to services">
+        <span>Scroll</span>
+        <svg width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M8 4v14m0 0l-5-5m5 5l5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+    </section>
+    <!-- Services -->
+    <section class="section section-soft" id="services">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Our Services</p>
+          <h2 class="section-title">Everything your clothes need,<br /><span class="text-teal">under one roof.</span></h2>
+          <p class="section-lead">From a quick self-wash to expert dry cleaning, we handle every garment with the care it deserves.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+                <circle cx="12" cy="13" r="5"/>
+                <path d="M8 6h2M14 6h.01"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Laundry Services</h3>
+            <p class="service-text">High-efficiency washers and dryers available 24/7, so you can get your laundry done on your schedule.</p>
+            <span class="service-tag">24/7 Available</span>
+          </article>
+
+          <article class="service-card featured">
+            <div class="card-badge">Most Popular</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 8.5V20a1 1 0 01-1 1H5a1 1 0 01-1-1V8.5"/>
+                <path d="M3 8.5l2-5h14l2 5"/>
+                <path d="M3 8.5a2.5 2.5 0 005 0 2.5 2.5 0 005 0 2.5 2.5 0 005 0 2.5 2.5 0 005 0"/>
+                <path d="M9 21v-6h6v6"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Drop-off Laundry</h3>
+            <p class="service-text">Leave your laundry with us, and we'll do the work for you. Washed, dried, folded, and ready to go.</p>
+            <span class="service-tag">We handle it</span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2l1.8 4.8L18.5 8l-3.8 3.8.9 5.2L12 14.5 8.4 17l.9-5.2L5.5 8l4.7-1.2L12 2z"/>
+                <path d="M5 20h14"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Dry Cleaning</h3>
+            <p class="service-text">Professional care for your delicate and special garments. We treat every piece with the attention it deserves.</p>
+            <span class="service-tag">Expert care</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" id="why-us">
+      <div class="container why-grid">
+        <div class="why-visual">
+          <div class="why-photo-card">
+            <div class="why-photo-inner">
+              <svg viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fresh folded laundry illustration">
+                <defs>
+                  <linearGradient id="foldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#eaf8f7"/>
+                    <stop offset="100%" style="stop-color:#cfeceb"/>
+                  </linearGradient>
+                </defs>
+                <rect width="360" height="440" rx="28" fill="url(#foldGrad)"/>
+                <!-- shelf -->
+                <rect x="55" y="270" width="250" height="10" rx="5" fill="#b7d8d7"/>
+                <rect x="75" y="280" width="10" height="90" rx="3" fill="#c9e2e1"/>
+                <rect x="275" y="280" width="10" height="90" rx="3" fill="#c9e2e1"/>
+                <!-- folded towels stack -->
+                <g>
+                  <rect x="90" y="230" width="180" height="22" rx="6" fill="#ffffff" stroke="#d6e8e8"/>
+                  <rect x="98" y="206" width="164" height="22" rx="6" fill="#bfe5e2" stroke="#a8d4d1"/>
+                  <rect x="106" y="182" width="148" height="22" rx="6" fill="#ffffff" stroke="#d6e8e8"/>
+                  <rect x="114" y="158" width="132" height="22" rx="6" fill="#8fceca" stroke="#7bbab6"/>
+                  <rect x="122" y="134" width="116" height="22" rx="6" fill="#ffffff" stroke="#d6e8e8"/>
+                  <!-- fold lines -->
+                  <path d="M180 140v10M180 164v10M180 188v10M180 212v10M180 236v10" stroke="#d2e6e5" stroke-width="1.5"/>
+                </g>
+                <!-- hanging shirt -->
+                <g transform="translate(60,60)">
+                  <path d="M70 0 L90 0 L100 18 L130 28 L120 50 L100 44 L100 110 L40 110 L40 44 L20 50 L10 28 L40 18 Z" fill="#ffffff" stroke="#cfe3e4" stroke-width="2"/>
+                  <path d="M70 0 Q80 18 90 0" fill="none" stroke="#cfe3e4" stroke-width="2"/>
+                  <circle cx="80" cy="0" r="3" fill="none" stroke="#b7cfd1" stroke-width="1.5"/>
+                  <path d="M80 -3 L80 -28 M65 -28 L95 -28" stroke="#b7cfd1" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M80 -28 Q60 -45 80 -55 Q100 -45 80 -28" fill="none" stroke="#9fc5c4" stroke-width="2.2"/>
+                </g>
+                <!-- sparkles -->
+                <g fill="#2f8f8a">
+                  <path d="M285 90 l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z"/>
+                  <path d="M55 350 l3 6 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" opacity="0.6"/>
+                  <circle cx="300" cy="320" r="4" opacity="0.4"/>
+                  <circle cx="70" cy="130" r="3" opacity="0.4"/>
+                </g>
+                <!-- bubbles -->
+                <circle cx="290" cy="170" r="18" fill="none" stroke="#9fd4d1" stroke-width="2" opacity="0.7"/>
+                <circle cx="305" cy="200" r="10" fill="none" stroke="#9fd4d1" stroke-width="1.5" opacity="0.5"/>
+                <circle cx="272" cy="205" r="6" fill="#a9dbd8" opacity="0.35"/>
+              </svg>
+            </div>
+            <div class="floating-note note-a">
+              <span class="note-icon" aria-hidden="true">&#10003;</span>
+              <span>Gentle on fabrics</span>
+            </div>
+            <div class="floating-note note-b">
+              <span class="note-icon leaf" aria-hidden="true">&#9752;</span>
+              <span>Eco-friendly</span>
+            </div>
+          </div>
+        </div>
+        <div class="why-copy">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2 class="section-title">Built around <span class="text-teal">quality &amp; convenience.</span></h2>
+          <p class="section-lead left">We combine premium products, modern technology, and genuine care to give your clothes the treatment they deserve.</p>
+          <div class="benefits">
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2l2.5 5 5.5.8-4 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4-3.9 5.5-.8L12 2z"/></svg>
+              </div>
+              <div>
+                <h3>Quality</h3>
+                <p>We use premium detergents and cutting-edge technology to deliver spotless results, every time.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div>
+                <h3>Convenience</h3>
+                <p>Open 7 days a week from 5:00 AM to 9:00 PM, so clean clothes fit into your life, not the other way around.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 22c5-4 8-7.5 8-12a8 8 0 10-16 0c0 4.5 3 8 8 12z"/><path d="M8 11c2 0 3-1 4-3 1 2 2 3 4 3 0 3-2 5-4 6-2-1-4-3-4-6z"/></svg>
+              </div>
+              <div>
+                <h3>Eco-Friendly</h3>
+                <p>Energy-efficient machines and environmentally safe cleaning methods that are kind to your clothes and the planet.</p>
+              </div>
+            </div>
+            <div class="benefit">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><circle cx="7" cy="7" r="1" fill="currentColor"/></svg>
+              </div>
+              <div>
+                <h3>Affordable</h3>
+                <p>Competitive pricing with loyalty programs available, because premium care shouldn't come at a premium price.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Residential & Commercial -->
+    <section class="section section-soft" id="business">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Comprehensive Services</p>
+          <h2 class="section-title">For homes <span class="text-teal">&amp; businesses.</span></h2>
+          <p class="section-lead">Whether it's your personal wardrobe or your business linens, we deliver the same standard of pristine care.</p>
+        </div>
+        <div class="audience-grid">
+          <article class="audience-card">
+            <div class="audience-visual residential">
+              <div class="audience-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10.5L12 3l9 7.5"/>
+                  <path d="M5 9.5V21h14V9.5"/>
+                  <path d="M9 21v-6h6v6"/>
+                </svg>
+              </div>
+            </div>
+            <div class="audience-body">
+              <p class="card-label">Residential Services</p>
+              <h3>Care for every home</h3>
+              <p>From everyday laundry to delicate garments, we handle all your household fabric care needs with precision and care. Perfect for busy professionals and families who value their time.</p>
+              <ul class="check-list">
+                <li><span class="check" aria-hidden="true">&#10003;</span>Everyday wear &amp; essentials</li>
+                <li><span class="check" aria-hidden="true">&#10003;</span>Delicates &amp; special garments</li>
+                <li><span class="check" aria-hidden="true">&#10003;</span>Convenient drop-off &amp; pickup</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="audience-card">
+            <div class="audience-visual commercial">
+              <div class="audience-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"/>
+                  <path d="M5 21V7l8-4 6 3v15"/>
+                  <path d="M9 21v-6h4v6"/>
+                  <path d="M9 9h1M13 9h1M9 13h1M13 13h1"/>
+                </svg>
+              </div>
+            </div>
+            <div class="audience-body">
+              <p class="card-label">Commercial Services</p>
+              <h3>Reliable partner for businesses</h3>
+              <p>We offer tailored solutions for businesses, including hotels, restaurants, spas, and other industries requiring high-volume, professional laundry services.</p>
+              <ul class="check-list">
+                <li><span class="check" aria-hidden="true">&#10003;</span>Hotels, restaurants &amp; spas</li>
+                <li><span class="check" aria-hidden="true">&#10003;</span>High-volume, on-time handling</li>
+                <li><span class="check" aria-hidden="true">&#10003;</span>Customizable service packages</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="promise-banner">
+          <div class="promise-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-5"/></svg>
+          </div>
+          <p class="promise-text">Our flexible scheduling and customizable service packages ensure we meet the unique needs of both our residential and commercial clients.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">How It Works</p>
+          <h2 class="section-title">Clean clothes in <span class="text-teal">three easy steps.</span></h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.15 10.81 19.79 19.79 0 01.1 2.14 2 2 0 012.09 0h3a2 2 0 012 1.72c.13 1 .37 1.98.72 2.92a2 2 0 01-.45 2.11L6.09 8a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <h3>Schedule</h3>
+            <p>Give us a call or book online. Choose a time that works for you.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 8.5V20a1 1 0 01-1 1H5a1 1 0 01-1-1V8.5"/><path d="M3 8.5l2-5h14l2 5"/><path d="M3 8.5a2.5 2.5 0 005 0 2.5 2.5 0 005 0 2.5 2.5 0 005 0 2.5 2.5 0 005 0"/></svg>
+            </div>
+            <h3>We clean</h3>
+            <p>We wash, dry, and dry-clean your garments with premium products and care.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </div>
+            <h3>Enjoy fresh</h3>
+            <p>Pick up or get your fresh, spotless clothes back, ready to wear.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Booking -->
+    <section class="section section-soft" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Get In Touch</p>
+          <h2 class="section-title">Ready for <span class="text-teal">pristine clothes?</span></h2>
+          <p class="section-lead left">Visit The Magnate Enterprises today and experience the difference in fabric care. Call us, message us on WhatsApp, or drop a request and we'll get back to you quickly.</p>
+
+          <div class="contact-actions">
+            <a class="btn btn-whatsapp contact-btn" href="https://wa.me/919849862123?text=Hello%20The%20Magnate%20Enterprises%2C%20I%20would%20like%20to%20book%20a%20laundry%20service." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M20.52 3.48A11.94 11.94 0 0012.02 0C5.39 0 .02 5.37.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.12-1.6A11.95 11.95 0 0012.01 24C18.64 24 24 18.63 24 12c0-3.2-1.25-6.21-3.48-8.52zM12.01 21.8c-1.82 0-3.6-.49-5.16-1.42l-.37-.22-3.63.95.97-3.54-.24-.36A9.8 9.8 0 012.2 12c0-5.41 4.4-9.8 9.82-9.8 2.62 0 5.08 1.02 6.93 2.88A9.74 9.74 0 0121.82 12c0 5.41-4.4 9.8-9.81 9.8zm5.38-7.35c-.29-.15-1.74-.86-2.01-.96-.27-.1-.47-.15-.66.15-.2.29-.76.96-.93 1.15-.17.2-.34.22-.64.07-.29-.15-1.24-.46-2.36-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.52.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.91-2.19-.24-.58-.49-.5-.66-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.07 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.74-.71 1.99-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.35z"/></svg>
+              WhatsApp: 98498 62123
+            </a>
+            <a class="btn btn-whatsapp contact-btn" href="https://wa.me/919849319555?text=Hello%20The%20Magnate%20Enterprises%2C%20I%20would%20like%20to%20book%20a%20laundry%20service." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M20.52 3.48A11.94 11.94 0 0012.02 0C5.39 0 .02 5.37.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.12-1.6A11.95 11.95 0 0012.01 24C18.64 24 24 18.63 24 12c0-3.2-1.25-6.21-3.48-8.52zM12.01 21.8c-1.82 0-3.6-.49-5.16-1.42l-.37-.22-3.63.95.97-3.54-.24-.36A9.8 9.8 0 012.2 12c0-5.41 4.4-9.8 9.82-9.8 2.62 0 5.08 1.02 6.93 2.88A9.74 9.74 0 0121.82 12c0 5.41-4.4 9.8-9.81 9.8zm5.38-7.35c-.29-.15-1.74-.86-2.01-.96-.27-.1-.47-.15-.66.15-.2.29-.76.96-.93 1.15-.17.2-.34.22-.64.07-.29-.15-1.24-.46-2.36-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.52.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.91-2.19-.24-.58-.49-.5-.66-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.07 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.74-.71 1.99-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.35z"/></svg>
+              WhatsApp: 98493 19555
+            </a>
+          </div>
+
+          <div class="contact-cards">
+            <div class="info-card">
+              <div class="info-icon whatsapp-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.52 3.48A11.94 11.94 0 0012.02 0C5.39 0 .02 5.37.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.12-1.6A11.95 11.95 0 0012.01 24C18.64 24 24 18.63 24 12c0-3.2-1.25-6.21-3.48-8.52zM12.01 21.8c-1.82 0-3.6-.49-5.16-1.42l-.37-.22-3.63.95.97-3.54-.24-.36A9.8 9.8 0 012.2 12c0-5.41 4.4-9.8 9.82-9.8 2.62 0 5.08 1.02 6.93 2.88A9.74 9.74 0 0121.82 12c0 5.41-4.4 9.8-9.81 9.8zm5.38-7.35c-.29-.15-1.74-.86-2.01-.96-.27-.1-.47-.15-.66.15-.2.29-.76.96-.93 1.15-.17.2-.34.22-.64.07-.29-.15-1.24-.46-2.36-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.52.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.91-2.19-.24-.58-.49-.5-.66-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.07 4.47.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.74-.71 1.99-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.35z"/></svg>
+              </div>
+              <div>
+                <p class="info-label">WhatsApp (Tap to chat)</p>
+                <p class="info-value">
+                  <a class="contact-link whatsapp-link" href="https://wa.me/919849862123?text=Hello%20The%20Magnate%20Enterprises%2C%20I%20would%20like%20to%20book%20a%20laundry%20service." target="_blank" rel="noopener noreferrer">+91 98498 62123</a>
+                  <span class="muted-sep">/</span>
+                  <a class="contact-link whatsapp-link" href="https://wa.me/919849319555?text=Hello%20The%20Magnate%20Enterprises%2C%20I%20would%20like%20to%20book%20a%20laundry%20service." target="_blank" rel="noopener noreferrer">+91 98493 19555</a>
+                </p>
+                <p class="info-hint">Click a number to send a request on WhatsApp.</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p class="info-label">Address</p>
+                <p class="info-value">1-113/1/330/1, Sy. No. 330, Devender Nagar,<br>Gajularamaram, Hyderabad - 500055</p>
+                <p class="info-hint"><a class="contact-link map-link" href="https://www.google.com/maps/search/?api=1&query=The+Magnate+Enterprises+1-113%2F1%2F330%2F1+Devender+Nagar+Gajularamaram+Hyderabad+500055" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div>
+                <p class="info-label">Business Hours</p>
+                <p class="info-value">Open 7 days a week<br>Morning 5:00 AM - Evening 9:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="booking-form" novalidate>
+            <h3 class="form-title">Book a service</h3>
+            <p class="form-sub">Fill in the details and we'll confirm your booking.</p>
+            <div class="form-row">
+              <label class="field">
+                <span>Full name</span>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </label>
+              <label class="field">
+                <span>Phone number</span>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone number" required />
+              </label>
+            </div>
+            <label class="field">
+              <span>Service type</span>
+              <select id="service" name="service">
+                <option value="Drop-off Laundry">Drop-off Laundry</option>
+                <option value="Dry Cleaning">Dry Cleaning</option>
+                <option value="Self-service Laundry">Self-service Laundry</option>
+                <option value="Commercial / Business Enquiry">Commercial / Business Enquiry</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Message (optional)</span>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your needs, e.g. number of items, pickup time..."></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-full">Request a Booking</button>
+            <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+          </form>
+          <div class="form-success" id="form-success" aria-hidden="true">
+            <div class="success-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+            </div>
+            <h3>Request received!</h3>
+            <p>Thank you for choosing The Magnate Enterprises. We'll get back to you shortly to confirm your booking.</p>
+            <p class="success-summary" id="success-summary"></p>
+            <a class="btn btn-whatsapp contact-btn wa-fallback" id="wa-fallback-link" href="https://wa.me/919849862123" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
+            <button type="button" class="btn btn-ghost" id="new-request">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer / End page -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <div class="footer-logo-wrap">
+          <img src="logo.jpg" alt="The Magnate Enterprises logo" class="footer-logo" />
+        </div>
+        <h2 class="footer-name">The Magnate Enterprises</h2>
+        <p class="footer-tagline">Your Premier Laundromat &amp; Dry Cleaning Service</p>
+        <div class="footer-divider" aria-hidden="true">
+          <span></span><span class="diamond"></span><span></span>
+        </div>
+        <p class="footer-message">Experience the difference in fabric care.</p>
+        <div class="footer-contact">
+          <p class="footer-contact-label">WhatsApp:</p>
+          <p><a class="whatsapp-link" href="https://wa.me/919849862123?text=Hello%20The%20Magnate%20Enterprises%2C%20I%20would%20like%20to%20book%20a%20laundry%20service." target="_blank" rel="noopener noreferrer">+91 98498 62123</a> &nbsp;|&nbsp; <a class="whatsapp-link" href="https://wa.me/919849319555?text=Hello%20The%20Magnate%20Enterprises%2C%20I%20would%20like%20to%20book%20a%20laundry%20service." target="_blank" rel="noopener noreferrer">+91 98493 19555</a></p>
+          <p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=The+Magnate+Enterprises+1-113%2F1%2F330%2F1+Devender+Nagar+Gajularamaram+Hyderabad+500055" target="_blank" rel="noopener noreferrer">1-113/1/330/1, Sy. No. 330, Devender Nagar, Gajularamaram, Hyderabad - 500055</a></p>
+          <p>Open 7 days a week: 5:00 AM - 9:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#why-us">Why Us</a>
+          <a href="#business">For Business</a>
+          <a href="#contact">Book a Pickup</a>
+        </div>
+        <p class="footer-copy">&copy; 2026 The Magnate Enterprises. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
